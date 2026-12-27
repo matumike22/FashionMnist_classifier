@@ -1,0 +1,26 @@
+# Local datasets and model artifacts
+data/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.zip
+
+# Python and development environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Credentials and machine-specific files
+.env
+.env.*
+!.env.example
+.DS_Store
+._*
+*.log
